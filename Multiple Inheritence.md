@@ -55,7 +55,7 @@ Addition: 15
 Subtraction: 5
 Division: 2.0
 ```
-##Result
+## Result
 Thus the Python program to calculate addition, subtraction, and division using Multiple Inheritance was written and executed successfully.
 
 
