@@ -101,7 +101,7 @@ Patient Age: 30
 Patient ID: P201
 Disease: Fever
 ```
-##Result
+## Result
 Thus the Python program to demonstrate Hierarchical Inheritance using Details, Employee, and Patient classes was written and executed successfully.
 
 
